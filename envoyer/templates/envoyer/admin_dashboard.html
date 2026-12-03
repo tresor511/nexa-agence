@@ -1,0 +1,52 @@
+{% extends 'envoyer/base.html' %}
+
+{% block title %}Administration | NexaMail{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+
+    <h1>Administration 👨‍💻</h1>
+
+    <p>Bienvenue dans votre espace de gestion NexaMail.</p>
+
+</div>
+
+<div class="dashboard-cards">
+
+    <div class="stat-card">
+        <p>Utilisateurs inscrits</p>
+        <h2>Administration</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Messages reçus</p>
+        <h2>0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Messages envoyés</p>
+        <h2>0</h2>
+    </div>
+
+</div>
+
+<div class="content-card">
+
+    <h2>Gestion de la messagerie</h2>
+
+    <div class="empty-state">
+
+        <p>Bienvenue dans votre espace administrateur.</p>
+
+        <br>
+
+        <a href="/admin/" class="btn-primary">
+            Administration Django →
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

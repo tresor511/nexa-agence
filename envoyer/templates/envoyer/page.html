@@ -1,0 +1,47 @@
+{% extends 'envoyer/base.html' %}
+
+{% block title %}{{ titre }} | NEXA VOYAGES{% endblock %}
+
+{% block public_content %}
+
+<header class="site-header">
+
+    <a href="{% url 'accueil' %}" class="site-logo">
+        NEXA <span>VOYAGES</span> ✈
+    </a>
+
+    <nav class="site-nav">
+        <a href="{% url 'accueil' %}">Accueil</a>
+        <a href="{% url 'destinations' %}">Destinations</a>
+        <a href="{% url 'voyages' %}">Voyages</a>
+        <a href="{% url 'trajets' %}">Trajets</a>
+        <a href="{% url 'conditions' %}">Conditions</a>
+        <a href="{% url 'apropos' %}">À propos</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+
+    <a href="{% url 'connexion' %}" class="btn-connexion">
+        Connexion
+    </a>
+
+</header>
+
+<main class="site-section">
+
+    <h1>{{ titre }}</h1>
+
+    <p>{{ description }}</p>
+
+    <p>
+        <a href="{% url 'accueil' %}" class="btn-primary">
+            Retour à l'accueil
+        </a>
+    </p>
+
+</main>
+
+<footer class="site-footer">
+    © 2026 NEXA VOYAGES
+</footer>
+
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends 'envoyer/base.html' %}
+
+{% block title %}Tableau de bord | NexaMail{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+
+    <h1>Bonjour {{ user.username }} 👋</h1>
+
+    <p>Bienvenue dans votre espace personnel NexaMail.</p>
+
+</div>
+
+<div class="dashboard-cards">
+
+    <div class="stat-card">
+        <p>Messages reçus</p>
+        <h2>0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Messages envoyés</p>
+        <h2>0</h2>
+    </div>
+
+    <div class="stat-card">
+        <p>Fichiers partagés</p>
+        <h2>0</h2>
+    </div>
+
+</div>
+
+<div class="content-card">
+
+    <h2>Bienvenue dans votre messagerie</h2>
+
+    <div class="empty-state">
+
+        <p>Vous n'avez pas encore de message.</p>
+
+        <br>
+
+        <a href="#" class="btn-primary">
+            Envoyer un message
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

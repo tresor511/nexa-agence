@@ -1,0 +1,62 @@
+{% extends 'envoyer/base.html' %}
+
+{% block title %}Accueil | NEXA AGENCE{% endblock %}
+
+{% block public_content %}
+
+<header class="site-header">
+
+    <a href="{% url 'accueil' %}" class="site-logo">
+        NEXA <span>AGENCE</span> ✈
+    </a>
+
+    <nav class="site-nav">
+        <a href="{% url 'accueil' %}">Accueil</a>
+        <a href="{% url 'destinations' %}">Destinations</a>
+        <a href="{% url 'voyages' %}">Voyages</a>
+        <a href="{% url 'trajets' %}">Trajets</a>
+        <a href="{% url 'conditions' %}">Conditions</a>
+        <a href="{% url 'apropos' %}">À propos</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+
+    <a href="{% url 'connexion' %}" class="btn-connexion">
+        Connexion
+    </a>
+
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                VOTRE PROCHAIN VOYAGE COMMENCE ICI
+            </p>
+
+            <h1>
+                Le monde à portée de voyage.
+            </h1>
+
+            <p>
+                Découvrez de nouvelles destinations, explorez le monde
+                et profitez de voyages organisés selon vos envies.
+            </p>
+
+            <a href="{% url 'destinations' %}" class="btn-primary">
+                Découvrir nos destinations →
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 NEXA AGENCE. Tous droits réservés.</p>
+</footer>
+
+{% endblock %}

@@ -1,0 +1,412 @@
+/* =========================================
+   CONFIGURATION GENERALE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #172b3a;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.site-header {
+    min-height: 85px;
+    padding: 15px 5%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 10;
+}
+
+.site-logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #172b3a;
+    white-space: nowrap;
+}
+
+.site-logo span {
+    color: #3867f5;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.site-nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    transition: 0.3s;
+}
+
+.site-nav a:hover {
+    color: #3867f5;
+}
+
+.btn-connexion {
+    padding: 11px 20px;
+    background: #3867f5;
+    color: white;
+    border-radius: 7px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* =========================================
+   PAGE D'ACCUEIL
+========================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(12, 31, 52, 0.65), rgba(12, 31, 52, 0.65)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85");
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    font-size: 19px;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 16px 27px;
+    background: #3867f5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #244bc4;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   PAGES DE L'AGENCE
+========================================= */
+
+.site-section {
+    max-width: 1150px;
+    min-height: 450px;
+    margin: auto;
+    padding: 90px 30px;
+}
+
+.site-section h1,
+.site-section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #172b3a;
+}
+
+.site-section p {
+    font-size: 17px;
+    color: #64748b;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   PAGE CONTACT
+========================================= */
+
+.contact-section {
+    width: 100%;
+    min-height: 85vh;
+    padding: 75px 20px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background: #f5f7fb;
+}
+
+.contact-heading {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact-heading h1 {
+    font-size: 42px;
+    color: #172b3a;
+    margin-bottom: 15px;
+}
+
+.contact-heading p {
+    font-size: 18px;
+    color: #64748b;
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 800px;
+    padding: 45px 50px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+}
+
+.contact-card form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.contact-card label {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #172b3a;
+}
+
+.contact-card input,
+.contact-card textarea {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dce3eb;
+    border-radius: 8px;
+    background: #fafcff;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+    border-color: #3867f5;
+    box-shadow: 0 0 0 3px rgba(56, 103, 245, 0.1);
+}
+
+.contact-card textarea {
+    min-height: 190px;
+    resize: vertical;
+}
+
+.contact-card button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 17px;
+    border: none;
+    border-radius: 8px;
+    background: #3867f5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-card button:hover {
+    background: #244bc4;
+}
+
+.success-message,
+.error-message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.success-message {
+    background: #e6f8ed;
+    color: #187a3d;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #c62828;
+}
+
+/* =========================================
+   CONNEXION ET INSCRIPTION
+========================================= */
+
+.auth-card {
+    width: 90%;
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 20px;
+    border: 1px solid #dce3eb;
+    border-radius: 7px;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    background: #3867f5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* =========================================
+   TABLEAUX DE BORD
+========================================= */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dashboard-cards > div {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+/* =========================================
+   PIED DE PAGE
+========================================= */
+
+.site-footer {
+    width: 100%;
+    padding: 25px 15px;
+    text-align: center;
+    background: #172b3a;
+    color: white;
+    font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .site-nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .site-header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .site-nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .contact-section {
+        padding: 45px 15px;
+    }
+
+    .contact-heading h1 {
+        font-size: 32px;
+    }
+
+    .contact-card {
+        padding: 25px 20px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+}
